@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="9 Steps to 100K - Interactive Step-by-Step Guide">
+    <title>9 Steps to 100K - Step-by-Step - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/wizard.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps Guide</a></li>
+          <li><a href="../pages/9-steps-interactive.html" class="active">Interactive</a></li>
+          <li><a href="../pages/forms.html">Forms & Documents</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="9-steps.html">9 Steps to 100K</a>
+          <span class="separator">/</span>
+          <span class="current">Interactive Guide</span>
+        </div>
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <h1 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary);">9 Steps to 100K</h1>
+          <p class="lead">Interactive step-by-step guide. Follow each step, track your progress, and build your path to $100,000.</p>
+          <div style="margin-top: 1.5rem;">
+            <a href="9-steps.html" class="btn btn-secondary" style="margin-right: 1rem;">View Full Guide</a>
+            <a href="9-steps-worksheet.html" class="btn btn-primary">Open Worksheet</a>
+          </div>
+        </div>
+
+        <div class="wizard-container" id="stepsWizard">
+          <div class="wizard-header">
+            <h2>Your Journey to $100,000</h2>
+            <p>Complete each step to build your personalized financial plan</p>
+          </div>
+
+          <div class="wizard-progress">
+            <div class="wizard-steps">
+              <div class="wizard-step active" data-step="0">
+                <div class="wizard-step-circle">1</div>
+                <div class="wizard-step-label">Assessment</div>
+              </div>
+              <div class="wizard-step" data-step="1">
+                <div class="wizard-step-circle">2</div>
+                <div class="wizard-step-label">Goals</div>
+              </div>
+              <div class="wizard-step" data-step="2">
+                <div class="wizard-step-circle">3</div>
+                <div class="wizard-step-label">Budget</div>
+              </div>
+              <div class="wizard-step" data-step="3">
+                <div class="wizard-step-circle">4</div>
+                <div class="wizard-step-label">Emergency</div>
+              </div>
+              <div class="wizard-step" data-step="4">
+                <div class="wizard-step-circle">5</div>
+                <div class="wizard-step-label">Debt</div>
+              </div>
+              <div class="wizard-step" data-step="5">
+                <div class="wizard-step-circle">6</div>
+                <div class="wizard-step-label">Income</div>
+              </div>
+              <div class="wizard-step" data-step="6">
+                <div class="wizard-step-circle">7</div>
+                <div class="wizard-step-label">Savings</div>
+              </div>
+              <div class="wizard-step" data-step="7">
+                <div class="wizard-step-circle">8</div>
+                <div class="wizard-step-label">Investing</div>
+              </div>
+              <div class="wizard-step" data-step="8">
+                <div class="wizard-step-circle">9</div>
+                <div class="wizard-step-label">Review</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-body">
+            <!-- Step 1 -->
+            <div class="wizard-step-content active" data-step-index="0">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">1</div>
+                  <h3>Financial Assessment</h3>
+                </div>
+                <p>Start by understanding your current financial situation. This foundation will guide all your decisions.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="step1_netWorth">Current Net Worth ($) <span class="required">*</span></label>
+                      <input type="number" id="step1_netWorth" name="netWorth" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                      <label for="step1_monthlyIncome">Monthly Income ($) <span class="required">*</span></label>
+                      <input type="number" id="step1_monthlyIncome" name="monthlyIncome" placeholder="0">
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="step1_monthlyExpenses">Monthly Expenses ($)</label>
+                      <input type="number" id="step1_monthlyExpenses" name="monthlyExpenses" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                      <label for="step1_totalDebt">Total Debt ($)</label>
+                      <input type="number" id="step1_totalDebt" name="totalDebt" placeholder="0">
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="step1_notes">Assessment Notes</label>
+                    <textarea id="step1_notes" name="assessmentNotes" rows="3" placeholder="Any additional financial context..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wizard-step-content" data-step-index="1">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">2</div>
+                  <h3>Goal Setting</h3>
+                </div>
+                <p>Define clear, measurable milestones on your path to $100,000. Break down the journey into achievable targets.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step2_targetDate">Target Date to Reach 100K</label>
+                    <input type="date" id="step2_targetDate" name="targetDate">
+                  </div>
+                  <div class="form-group">
+                    <label for="step2_milestone1">Milestone 1: $10,000</label>
+                    <input type="text" id="step2_milestone1" name="milestone1" placeholder="Target date or strategy">
+                  </div>
+                  <div class="form-group">
+                    <label for="step2_milestone2">Milestone 2: $25,000</label>
+                    <input type="text" id="step2_milestone2" name="milestone2" placeholder="Target date or strategy">
+                  </div>
+                  <div class="form-group">
+                    <label for="step2_milestone3">Milestone 3: $50,000</label>
+                    <input type="text" id="step2_milestone3" name="milestone3" placeholder="Target date or strategy">
+                  </div>
+                  <div class="form-group">
+                    <label for="step2_milestone4">Milestone 4: $75,000</label>
+                    <input type="text" id="step2_milestone4" name="milestone4" placeholder="Target date or strategy">
+                  </div>
+                  <div class="form-group">
+                    <label for="step2_milestone5">Milestone 5: $100,000</label>
+                    <input type="text" id="step2_milestone5" name="milestone5" placeholder="Target date or strategy">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="wizard-step-content" data-step-index="2">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">3</div>
+                  <h3>Budget Creation</h3>
+                </div>
+                <p>Create a realistic budget that prioritizes savings. Identify areas to optimize spending and free up capital.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="step3_housing">Housing ($/month)</label>
+                      <input type="number" id="step3_housing" name="housing" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                      <label for="step3_transportation">Transportation ($/month)</label>
+                      <input type="number" id="step3_transportation" name="transportation" placeholder="0">
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="step3_food">Food ($/month)</label>
+                      <input type="number" id="step3_food" name="food" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                      <label for="step3_utilities">Utilities ($/month)</label>
+                      <input type="number" id="step3_utilities" name="utilities" placeholder="0">
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="step3_other">Other Expenses ($/month)</label>
+                    <input type="number" id="step3_other" name="otherExpenses" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step3_budgetNotes">Optimization Notes</label>
+                    <textarea id="step3_budgetNotes" name="budgetNotes" rows="3" placeholder="Where can you reduce spending?"></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="wizard-step-content" data-step-index="3">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">4</div>
+                  <h3>Emergency Fund</h3>
+                </div>
+                <p>Build a safety net to protect against unexpected expenses. This prevents derailment of your wealth-building progress.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="step4_current">Current Emergency Fund ($)</label>
+                      <input type="number" id="step4_current" name="currentEmergency" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                      <label for="step4_target">Target Emergency Fund ($)</label>
+                      <input type="number" id="step4_target" name="targetEmergency" value="10000">
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="step4_strategy">Strategy to Build Emergency Fund</label>
+                    <textarea id="step4_strategy" name="emergencyStrategy" rows="3" placeholder="How will you build this fund?"></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="wizard-step-content" data-step-index="4">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">5</div>
+                  <h3>Debt Management</h3>
+                </div>
+                <p>Eliminate high-interest debt to free up capital for wealth building. Learn about validation, disputes, and payoff strategies.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step5_highInterest">High Interest Debt ($)</label>
+                    <input type="number" id="step5_highInterest" name="highInterestDebt" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step5_strategy">Payoff Strategy</label>
+                    <select id="step5_strategy" name="debtStrategy">
+                      <option value="">Select strategy</option>
+                      <option value="avalanche">Avalanche (highest interest first)</option>
+                      <option value="snowball">Snowball (smallest balance first)</option>
+                      <option value="consolidation">Debt consolidation</option>
+                      <option value="settlement">Debt settlement</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="step5_notes">Debt Management Notes</label>
+                    <textarea id="step5_notes" name="debtNotes" rows="3" placeholder="Which debts to tackle first?"></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="wizard-step-content" data-step-index="5">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">6</div>
+                  <h3>Income Optimization</h3>
+                </div>
+                <p>Explore ways to increase your earning potential. Side businesses, skill development, and career advancement can accelerate your progress.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step6_side1">Side Income Source 1</label>
+                    <input type="text" id="step6_side1" name="sideIncome1" placeholder="e.g., Freelancing">
+                  </div>
+                  <div class="form-group">
+                    <label for="step6_side1Amount">Monthly Amount ($)</label>
+                    <input type="number" id="step6_side1Amount" name="sideIncome1Amount" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step6_side2">Side Income Source 2</label>
+                    <input type="text" id="step6_side2" name="sideIncome2" placeholder="e.g., Consulting">
+                  </div>
+                  <div class="form-group">
+                    <label for="step6_side2Amount">Monthly Amount ($)</label>
+                    <input type="number" id="step6_side2Amount" name="sideIncome2Amount" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step6_notes">Income Optimization Notes</label>
+                    <textarea id="step6_notes" name="incomeNotes" rows="3" placeholder="Skills to develop, opportunities to pursue..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 7 -->
+            <div class="wizard-step-content" data-step-index="6">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">7</div>
+                  <h3>Strategic Saving</h3>
+                </div>
+                <p>Implement disciplined saving strategies. Automate contributions and take advantage of high-yield accounts.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step7_monthlyGoal">Monthly Savings Goal ($)</label>
+                    <input type="number" id="step7_monthlyGoal" name="monthlySavingsGoal" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step7_accountType">Savings Account Type</label>
+                    <select id="step7_accountType" name="savingsAccountType">
+                      <option value="">Select type</option>
+                      <option value="high-yield">High-Yield Savings</option>
+                      <option value="money-market">Money Market</option>
+                      <option value="cd">Certificate of Deposit</option>
+                      <option value="retirement">Retirement Account</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="step7_notes">Saving Strategy Notes</label>
+                    <textarea id="step7_notes" name="savingNotes" rows="3" placeholder="Automation rules, account choices..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 8 -->
+            <div class="wizard-step-content" data-step-index="7">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">8</div>
+                  <h3>Smart Investing</h3>
+                </div>
+                <p>Allocate capital to diversified investment opportunities. Understand risk tolerance and build a portfolio aligned with your goals.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step8_accountType">Investment Account Type</label>
+                    <select id="step8_accountType" name="investmentAccountType">
+                      <option value="">Select type</option>
+                      <option value="brokerage">Brokerage Account</option>
+                      <option value="401k">401(k)</option>
+                      <option value="ira">IRA</option>
+                      <option value="real-estate">Real Estate</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="step8_monthly">Monthly Investment Amount ($)</label>
+                    <input type="number" id="step8_monthly" name="monthlyInvestment" placeholder="0">
+                  </div>
+                  <div class="form-group">
+                    <label for="step8_risk">Risk Tolerance</label>
+                    <select id="step8_risk" name="riskTolerance">
+                      <option value="">Select level</option>
+                      <option value="conservative">Conservative</option>
+                      <option value="moderate">Moderate</option>
+                      <option value="aggressive">Aggressive</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="step8_notes">Investment Strategy Notes</label>
+                    <textarea id="step8_notes" name="investmentNotes" rows="3" placeholder="Portfolio allocation, fund choices..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 9 -->
+            <div class="wizard-step-content" data-step-index="8">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">9</div>
+                  <h3>Review & Adjust</h3>
+                </div>
+                <p>Regular review ensures you stay on track. Set a review cadence and document adjustments as you progress.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="step9_frequency">Review Frequency</label>
+                    <select id="step9_frequency" name="reviewFrequency">
+                      <option value="">Select frequency</option>
+                      <option value="weekly">Weekly</option>
+                      <option value="biweekly">Bi-weekly</option>
+                      <option value="monthly">Monthly</option>
+                      <option value="quarterly">Quarterly</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="step9_notes">Review Notes & Adjustments</label>
+                    <textarea id="step9_notes" name="reviewNotes" rows="4" placeholder="Key metrics to track, adjustment triggers..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-footer">
+            <button type="button" class="btn btn-secondary" data-wizard="prev">← Previous</button>
+            <span class="wizard-step-counter">Step 1 of 9</span>
+            <div class="wizard-actions">
+              <button type="button" class="btn btn-secondary" onclick="clearWizard()">Reset</button>
+              <button type="button" class="btn btn-success" data-wizard="complete">Complete Guide</button>
+              <button type="button" class="btn btn-primary" data-wizard="next">Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Progress Overview</h2>
+          <div id="progressOverview" style="padding: 1.5rem; background: var(--bg-light); border-radius: 8px;">
+            <p><strong>Steps Completed:</strong> <span id="completedSteps">0</span> of 9</p>
+            <div style="background: var(--border); height: 12px; border-radius: 6px; overflow: hidden; margin-top: 1rem;">
+              <div id="progressBar" style="background: linear-gradient(90deg, var(--secondary), var(--accent)); height: 100%; width: 0%; transition: width 0.5s;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="9-steps.html" class="btn btn-secondary">Back to Full Guide</a>
+          <a href="9-steps-worksheet.html" class="btn btn-primary" style="margin-left: 1rem;">Open Worksheet</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>Educational resources for financial literacy and wealth building.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/wizard.js"></script>
+  <script>
+    let wizard;
+
+    document.addEventListener('DOMContentLoaded', function() {
+      wizard = new StepWizard('stepsWizard', {
+        currentStep: 0,
+        showProgress: true,
+        allowSkip: false,
+        onComplete: function(data) {
+          showCompletion('stepsWizard');
+        },
+        onChange: function(step) {
+          updateProgressOverview();
+        }
+      });
+
+      wizard.loadFromStorage();
+      updateProgressOverview();
+    });
+
+    function updateProgressOverview() {
+      const totalSteps = 9;
+      const currentStep = wizard ? wizard.currentStep + 1 : 1;
+      const completed = Math.max(0, currentStep - 1);
+      
+      document.getElementById('completedSteps').textContent = completed;
+      const progress = (completed / totalSteps) * 100;
+      document.getElementById('progressBar').style.width = progress + '%';
+    }
+
+    function clearWizard() {
+      if (confirm('Are you sure you want to reset all progress?')) {
+        if (wizard) {
+          wizard.reset();
+          updateProgressOverview();
+        }
+      }
+    }
+
+    function showCompletion(wizardId) {
+      const container = document.getElementById(wizardId);
+      if (!container) return;
+
+      const wizardBody = container.querySelector('.wizard-body');
+      const wizardFooter = container.querySelector('.wizard-footer');
+      const wizardProgress = container.querySelector('.wizard-progress');
+      const wizardHeader = container.querySelector('.wizard-header');
+
+      if (wizardProgress) wizardProgress.style.display = 'none';
+      if (wizardFooter) wizardFooter.style.display = 'none';
+      if (wizardHeader) {
+        wizardHeader.innerHTML = `
+          <div class="wizard-completion">
+            <div class="completion-icon">🎉</div>
+            <h3>Congratulations!</h3>
+            <p>You've completed the 9 Steps to 100K guide. You now have a personalized financial plan to build your wealth.</p>
+            <div style="margin-top: 2rem;">
+              <button class="btn btn-primary" onclick="location.reload()">Start Over</button>
+              <a href="9-steps-worksheet.html" class="btn btn-secondary" style="margin-left: 1rem;">Open Worksheet</a>
+            </div>
+          </div>
+        `;
+      }
+
+      if (wizardBody) {
+        wizardBody.innerHTML = `
+          <div class="wizard-completion">
+            <div class="completion-icon">🎉</div>
+            <h3>Guide Complete!</h3>
+            <p>You've worked through all 9 steps. Your plan is ready.</p>
+            <div style="margin-top: 2rem; text-align: left; max-width: 600px; margin-left: auto; margin-right: auto;">
+              <h4 style="color: var(--primary); margin-bottom: 1rem;">Next Actions</h4>
+              <ul style="margin-left: 2rem; color: var(--text-medium); line-height: 2;">
+                <li>Review your completed plan</li>
+                <li>Save or print your worksheet</li>
+                <li>Set up automatic transfers for savings</li>
+                <li>Schedule your first review date</li>
+                <li>Take action on debt reduction</li>
+              </ul>
+            </div>
+            <div style="margin-top: 2rem;">
+              <button class="btn btn-primary" onclick="location.reload()">Start Over</button>
+              <a href="9-steps-worksheet.html" class="btn btn-secondary" style="margin-left: 1rem;">Open Worksheet</a>
+            </div>
+          </div>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notice of Tender - Financial transaction template">
+    <title>Notice of Tender - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/forms.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <span class="current">Notice of Tender</span>
+        </div>
+        <p class="lead">Formal notice of tender for financial transactions. Use this template to provide formal notice of payment tender and terms of acceptance.</p>
+
+        <form id="noticeOfTenderForm">
+          <div class="document-viewer">
+            <h2>Notice of Tender</h2>
+
+            <div class="form-section">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tenderDate">Date <span class="required">*</span></label>
+                  <input type="date" id="tenderDate" name="tenderDate" required>
+                </div>
+                <div class="form-group">
+                  <label for="tenderReference">Reference Number</label>
+                  <input type="text" id="tenderReference" name="tenderReference" placeholder="e.g., INV-2024-001">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>From (Tendering Party)</h3>
+              <div class="form-group">
+                <label for="tendererName">Name <span class="required">*</span></label>
+                <input type="text" id="tendererName" name="tendererName" required>
+              </div>
+              <div class="form-group">
+                <label for="tendererAddress">Address <span class="required">*</span></label>
+                <input type="text" id="tendererAddress" name="tendererAddress" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tendererCity">City <span class="required">*</span></label>
+                  <input type="text" id="tendererCity" name="tendererCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="tendererState">State <span class="required">*</span></label>
+                  <input type="text" id="tendererState" name="tendererState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="tendererZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="tendererZip" name="tendererZip" required>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>To (Receiving Party)</h3>
+              <div class="form-group">
+                <label for="recipientName">Name <span class="required">*</span></label>
+                <input type="text" id="recipientName" name="recipientName" required>
+              </div>
+              <div class="form-group">
+                <label for="recipientAddress">Address <span class="required">*</span></label>
+                <input type="text" id="recipientAddress" name="recipientAddress" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="recipientCity">City <span class="required">*</span></label>
+                  <input type="text" id="recipientCity" name="recipientCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="recipientState">State <span class="required">*</span></label>
+                  <input type="text" id="recipientState" name="recipientState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="recipientZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="recipientZip" name="recipientZip" required>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Tender Details</h3>
+              <div class="form-group">
+                <label for="tenderAmount">Amount Tendered <span class="required">*</span></label>
+                <input type="text" id="tenderAmount" name="tenderAmount" required placeholder="$0.00">
+              </div>
+              <div class="form-group">
+                <label for="tenderMethod">Method of Tender <span class="required">*</span></label>
+                <select id="tenderMethod" name="tenderMethod" required>
+                  <option value="">Select method</option>
+                  <option value="cash">Cash</option>
+                  <option value="check">Check</option>
+                  <option value="money-order">Money Order</option>
+                  <option value="wire-transfer">Wire Transfer</option>
+                  <option value="certified-funds">Certified Funds</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="tenderPurpose">Purpose of Tender <span class="required">*</span></label>
+                <textarea id="tenderPurpose" name="tenderPurpose" rows="3" required placeholder="Describe what this payment is for..."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="tenderAccount">Account/Invoice Reference</label>
+                <input type="text" id="tenderAccount" name="tenderAccount" placeholder="e.g., Account #12345">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Terms and Conditions</h3>
+              <div class="form-group">
+                <label for="tenderTerms">Terms of Acceptance</label>
+                <textarea id="tenderTerms" name="tenderTerms" rows="4">This tender is offered as full satisfaction of the amount stated above. Acceptance of this tender constitutes agreement that the obligation is fully satisfied and no further amounts are due.</textarea>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="tenderFullSatisfaction" name="tenderFullSatisfaction" checked>
+                <label for="tenderFullSatisfaction">This tender is offered as full and final satisfaction of the debt/obligation</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="tenderConditional" name="tenderConditional">
+                <label for="tenderConditional">This tender is conditional upon [specify conditions]</label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Declaration</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">I declare that the information provided is true and correct to the best of my knowledge.</p>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="tendererSignature">Signature <span class="required">*</span></label>
+                  <input type="text" id="tendererSignature" name="tendererSignature" required placeholder="Type full name">
+                </div>
+                <div class="form-group">
+                  <label for="tendererSignatureDate">Date <span class="required">*</span></label>
+                  <input type="date" id="tendererSignatureDate" name="tendererSignatureDate" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" onclick="validateForm()">Validate Form</button>
+              <button type="button" class="btn btn-success" onclick="saveFormData()">Save Progress</button>
+              <button type="button" class="btn btn-secondary" onclick="printForm()">Print Form</button>
+              <button type="button" class="btn btn-danger" onclick="clearForm()">Clear</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Usage Notes</h2>
+          <ul style="margin-left: 2rem; color: var(--text-medium); line-height: 2;">
+            <li>This notice should be sent via certified mail with return receipt requested.</li>
+            <li>Keep a copy of the completed form and proof of mailing.</li>
+            <li>Consult with a legal professional before using this form for significant transactions.</li>
+            <li>Ensure all parties are clearly identified and the amount is accurate.</li>
+          </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This form is a template. Consult legal counsel before use.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/forms.js"></script>
+</body>
+</html>
+
+

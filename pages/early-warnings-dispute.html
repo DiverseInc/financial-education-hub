@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Early Warnings Dispute Form - Dispute inaccurate financial information">
+    <title>Early Warnings Dispute - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/forms.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <span class="current">Early Warnings Dispute</span>
+        </div>
+        <h1>Early Warnings Dispute Form</h1>
+        <p class="lead">Formal dispute letter for inaccurate early warning notices or financial information. Use this form to correct errors on your record.</p>
+
+        <div class="alert alert-info">
+          <strong>Tip:</strong> Send this dispute via certified mail with return receipt requested. The credit bureau has 30 days to investigate.
+        </div>
+
+        <form id="earlyWarningsDisputeForm">
+          <div class="document-viewer">
+            <h2>Early Warnings Dispute Letter</h2>
+
+            <div class="form-section">
+              <h3>Your Information</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="disputerName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="disputerName" name="disputerName" required>
+                </div>
+                <div class="form-group">
+                  <label for="disputerAddress">Address <span class="required">*</span></label>
+                  <input type="text" id="disputerAddress" name="disputerAddress" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="disputerCity">City <span class="required">*</span></label>
+                  <input type="text" id="disputerCity" name="disputerCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="disputerState">State <span class="required">*</span></label>
+                  <input type="text" id="disputerState" name="disputerState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="disputerZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="disputerZip" name="disputerZip" required>
+              </div>
+              <div class="form-group">
+                <label for="disputerSSN">Social Security Number (last 4 digits)</label>
+                <input type="text" id="disputerSSN" name="disputerSSN" maxlength="4">
+              </div>
+              <div class="form-group">
+                <label for="disputerDOB">Date of Birth</label>
+                <input type="date" id="disputerDOB" name="disputerDOB">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Recipient Information</h3>
+              <div class="form-group">
+                <label for="recipientName">Credit Bureau / Agency Name <span class="required">*</span></label>
+                <input type="text" id="recipientName" name="recipientName" required placeholder="e.g., Equifax, Experian, TransUnion">
+              </div>
+              <div class="form-group">
+                <label for="recipientAddress">Address <span class="required">*</span></label>
+                <input type="text" id="recipientAddress" name="recipientAddress" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="recipientCity">City <span class="required">*</span></label>
+                  <input type="text" id="recipientCity" name="recipientCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="recipientState">State <span class="required">*</span></label>
+                  <input type="text" id="recipientState" name="recipientState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="recipientZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="recipientZip" name="recipientZip" required>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Dispute Details</h3>
+              <div class="form-group">
+                <label for="disputeItem">Item Being Disputed <span class="required">*</span></label>
+                <input type="text" id="disputeItem" name="disputeItem" required placeholder="e.g., Late payment on Account #12345">
+              </div>
+              <div class="form-group">
+                <label for="disputeAccount">Account Number (if applicable)</label>
+                <input type="text" id="disputeAccount" name="disputeAccount">
+              </div>
+              <div class="form-group">
+                <label for="disputeReason">Reason for Dispute <span class="required">*</span></label>
+                <select id="disputeReason" name="disputeReason" required>
+                  <option value="">Select reason</option>
+                  <option value="not-mine">Not my account</option>
+                  <option value="paid">Account was paid</option>
+                  <option value="fraud">Fraudulent account</option>
+                  <option value="incorrect-amount">Incorrect amount</option>
+                  <option value="incorrect-status">Incorrect status</option>
+                  <option value="duplicate">Duplicate entry</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="disputeExplanation">Detailed Explanation <span class="required">*</span></label>
+                <textarea id="disputeExplanation" name="disputeExplanation" rows="5" required placeholder="Explain why this item is inaccurate..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Supporting Documentation</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">Check all documents you are including:</p>
+              
+              <div class="checkbox-group">
+                <input type="checkbox" id="docProofPayment" name="docProofPayment">
+                <label for="docProofPayment">Proof of payment</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="docCourtDocs" name="docCourtDocs">
+                <label for="docCourtDocs">Court documents</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="docPoliceReport" name="docPoliceReport">
+                <label for="docPoliceReport">Police report (for fraud)</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="docStatements" name="docStatements">
+                <label for="docStatements">Account statements</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="docOther" name="docOther">
+                <label for="docOther">Other (describe below)</label>
+              </div>
+              <div class="form-group" style="margin-top: 1rem;">
+                <label for="otherDocsDescription">Description of other documents</label>
+                <textarea id="otherDocsDescription" name="otherDocsDescription" rows="2"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Declaration</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">I declare under penalty of perjury that the information provided in this dispute is true and correct to the best of my knowledge.</p>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="disputerSignature">Signature <span class="required">*</span></label>
+                  <input type="text" id="disputerSignature" name="disputerSignature" required placeholder="Type full name">
+                </div>
+                <div class="form-group">
+                  <label for="disputerSignatureDate">Date <span class="required">*</span></label>
+                  <input type="date" id="disputerSignatureDate" name="disputerSignatureDate" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" onclick="validateForm()">Validate Form</button>
+              <button type="button" class="btn btn-success" onclick="saveFormData()">Save Progress</button>
+              <button type="button" class="btn btn-secondary" onclick="printForm()">Print Form</button>
+              <button type="button" class="btn btn-danger" onclick="clearForm()">Clear</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Dispute Process</h2>
+          <ol style="margin-left: 2rem; color: var(--text-medium); line-height: 2;">
+            <li>Complete this dispute form with all required information</li>
+            <li>Gather supporting documentation</li>
+            <li>Send via certified mail with return receipt requested</li>
+            <li>The credit bureau has 30 days to investigate</li>
+            <li>Follow up if you don't receive a response within 30 days</li>
+          </ol>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This form is a template. Consult legal counsel before use.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/forms.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Affidavit of Truth - Sworn statement template">
+    <title>Affidavit of Truth - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/forms.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <span class="current">Affidavit of Truth</span>
+        </div>
+        <p class="lead">General affidavit template for sworn statements. Complete all sections and have notarized for legal use.</p>
+
+        <div class="alert alert-warning">
+          <strong>Important:</strong> This affidavit must be signed in the presence of a notary public to be legally valid.
+        </div>
+
+        <form id="affidavitForm">
+          <div class="document-viewer">
+            <h2>Affidavit of Truth</h2>
+
+            <div class="form-section">
+              <h3>Affiant Information</h3>
+              <div class="form-group">
+                <label for="affiantName">Full Name <span class="required">*</span></label>
+                <input type="text" id="affiantName" name="affiantName" required>
+              </div>
+              <div class="form-group">
+                <label for="affiantAddress">Address <span class="required">*</span></label>
+                <input type="text" id="affiantAddress" name="affiantAddress" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="affiantCity">City <span class="required">*</span></label>
+                  <input type="text" id="affiantCity" name="affiantCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="affiantState">State <span class="required">*</span></label>
+                  <input type="text" id="affiantState" name="affiantState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="affiantZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="affiantZip" name="affiantZip" required>
+              </div>
+              <div class="form-group">
+                <label for="affiantPhone">Phone Number</label>
+                <input type="tel" id="affiantPhone" name="affiantPhone">
+              </div>
+              <div class="form-group">
+                <label for="affiantEmail">Email Address</label>
+                <input type="email" id="affiantEmail" name="affiantEmail">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Statement of Facts</h3>
+              <div class="form-group">
+                <label for="affiantStatement">I, <span id="affiantNameDisplay"></span>, being duly sworn, depose and state as follows:</label>
+                <textarea id="affiantStatement" name="affiantStatement" rows="8" required placeholder="State the facts of which you have personal knowledge..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Additional Statements</h3>
+              <div class="form-group">
+                <label for="affiantExhibit">Exhibit A Description</label>
+                <input type="text" id="affiantExhibit" name="affiantExhibit" placeholder="e.g., Copy of contract, Bank statement">
+              </div>
+              <div class="form-group">
+                <label for="affiantAdditionalInfo">Additional Information</label>
+                <textarea id="affiantAdditionalInfo" name="affiantAdditionalInfo" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Oath and Signature</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">I declare under penalty of perjury under the laws of the State of <span id="stateNameDisplay"></span> that the foregoing is true and correct.</p>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="affiantSignature">Signature of Affiant <span class="required">*</span></label>
+                  <input type="text" id="affiantSignature" name="affiantSignature" required placeholder="Type full name">
+                </div>
+                <div class="form-group">
+                  <label for="affiantSignatureDate">Date <span class="required">*</span></label>
+                  <input type="date" id="affiantSignatureDate" name="affiantSignatureDate" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Notary Public</h3>
+              <div class="form-group">
+                <label for="notaryState">State of</label>
+                <input type="text" id="notaryState" name="notaryState" placeholder="State">
+              </div>
+              <div class="form-group">
+                <label for="notaryCounty">County of</label>
+                <input type="text" id="notaryCounty" name="notaryCounty" placeholder="County">
+              </div>
+              <div class="form-group">
+                <label for="notaryName">Notary Public Name <span class="required">*</span></label>
+                <input type="text" id="notaryName" name="notaryName" required>
+              </div>
+              <div class="form-group">
+                <label for="notaryCommissionNumber">Commission Number</label>
+                <input type="text" id="notaryCommissionNumber" name="notaryCommissionNumber">
+              </div>
+              <div class="form-group">
+                <label for="notaryCommissionExpiry">Commission Expiration Date</label>
+                <input type="date" id="notaryCommissionExpiry" name="notaryCommissionExpiry">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="notarySignature">Notary Signature <span class="required">*</span></label>
+                  <input type="text" id="notarySignature" name="notarySignature" required placeholder="Type full name">
+                </div>
+                <div class="form-group">
+                  <label for="notarySignatureDate">Date <span class="required">*</span></label>
+                  <input type="date" id="notarySignatureDate" name="notarySignatureDate" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" onclick="validateForm()">Validate Form</button>
+              <button type="button" class="btn btn-success" onclick="saveFormData()">Save Progress</button>
+              <button type="button" class="btn btn-secondary" onclick="printForm()">Print Form</button>
+              <button type="button" class="btn btn-danger" onclick="clearForm()">Clear</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Usage Notes</h2>
+          <ul style="margin-left: 2rem; color: var(--text-medium); line-height: 2;">
+            <li>This affidavit must be signed in the presence of a notary public.</li>
+            <li>Bring valid identification to the notary.</li>
+            <li>Only state facts of which you have personal knowledge.</li>
+            <li>Perjury is a serious offense - ensure all statements are truthful.</li>
+          </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This form is a template. Consult legal counsel before use.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/forms.js"></script>
+</body>
+</html>
+
+

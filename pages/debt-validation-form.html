@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Debt Validation Form - Request validation of debt from creditors">
+    <title>Debt Validation Form - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/forms.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <span class="current">Debt Validation</span>
+        </div>
+        <p class="lead">Use this form to request validation of a debt from a creditor or collection agency. Under the Fair Debt Collection Practices Act (FDCPA), you have the right to request verification of any debt.</p>
+
+        <div class="alert alert-info">
+          <strong>Important:</strong> Send this form via certified mail with return receipt requested. Keep copies of all correspondence for your records.
+        </div>
+
+        <form id="debtValidationForm">
+          <div class="form-container">
+            <h2 class="form-title">Debt Validation Request</h2>
+
+            <div class="form-section">
+              <h3>Your Information</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="yourName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="yourName" name="yourName" required>
+                </div>
+                <div class="form-group">
+                  <label for="yourAddress">Address <span class="required">*</span></label>
+                  <input type="text" id="yourAddress" name="yourAddress" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="yourCity">City <span class="required">*</span></label>
+                  <input type="text" id="yourCity" name="yourCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="yourState">State <span class="required">*</span></label>
+                  <input type="text" id="yourState" name="yourState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="yourZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="yourZip" name="yourZip" required>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Creditor/Collector Information</h3>
+              <div class="form-group">
+                <label for="creditorName">Creditor/Collection Agency Name <span class="required">*</span></label>
+                <input type="text" id="creditorName" name="creditorName" required>
+              </div>
+              <div class="form-group">
+                <label for="creditorAddress">Address <span class="required">*</span></label>
+                <input type="text" id="creditorAddress" name="creditorAddress" required>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="creditorCity">City <span class="required">*</span></label>
+                  <input type="text" id="creditorCity" name="creditorCity" required>
+                </div>
+                <div class="form-group">
+                  <label for="creditorState">State <span class="required">*</span></label>
+                  <input type="text" id="creditorState" name="creditorState" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="creditorZip">ZIP Code <span class="required">*</span></label>
+                <input type="text" id="creditorZip" name="creditorZip" required>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Debt Information</h3>
+              <div class="form-group">
+                <label for="accountNumber">Account Number (if known)</label>
+                <input type="text" id="accountNumber" name="accountNumber">
+              </div>
+              <div class="form-group">
+                <label for="debtAmount">Amount Alleged Owed <span class="required">*</span></label>
+                <input type="text" id="debtAmount" name="debtAmount" required>
+              </div>
+              <div class="form-group">
+                <label for="dateOfDebt">Date of Original Debt</label>
+                <input type="date" id="dateOfDebt" name="dateOfDebt">
+              </div>
+              <div class="form-group">
+                <label for="creditorOriginal">Original Creditor (if different from above)</label>
+                <input type="text" id="creditorOriginal" name="creditorOriginal">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Validation Requested</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">Please confirm the following information:</p>
+              
+              <div class="checkbox-group">
+                <input type="checkbox" id="validateDebt" name="validateDebt" checked>
+                <label for="validateDebt">Verification of the debt amount</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="validateName" name="validateName" checked>
+                <label for="validateName">Proof that I am the responsible party</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="validateContract" name="validateContract" checked>
+                <label for="validateContract">Copy of the original contract/agreement</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="validateAssignment" name="validateAssignment">
+                <label for="validateAssignment">Documentation of debt assignment (if applicable)</label>
+              </div>
+              <div class="checkbox-group">
+                <input type="checkbox" id="validateLicense" name="validateLicense">
+                <label for="validateLicense">Proof of licensing to collect debts in my state</label>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Additional Information</h3>
+              <div class="form-group">
+                <label for="additionalInfo">Any additional information or context</label>
+                <textarea id="additionalInfo" name="additionalInfo" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Declaration</h3>
+              <p style="margin-bottom: 1rem; color: var(--text-medium);">I declare under penalty of perjury that the foregoing is true and correct to the best of my knowledge.</p>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="signatureDate">Date <span class="required">*</span></label>
+                  <input type="date" id="signatureDate" name="signatureDate" required>
+                </div>
+                <div class="form-group">
+                  <label for="signature">Signature <span class="required">*</span></label>
+                  <input type="text" id="signature" name="signature" required placeholder="Type full name">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" onclick="validateForm()">Validate Form</button>
+              <button type="button" class="btn btn-success" onclick="saveFormData()">Save Progress</button>
+              <button type="button" class="btn btn-secondary" onclick="printForm()">Print Form</button>
+              <button type="button" class="btn btn-danger" onclick="clearForm()">Clear</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Next Steps</h2>
+          <p>After completing this form:</p>
+          <ol style="margin-left: 2rem; margin-top: 1rem; color: var(--text-medium); line-height: 2;">
+            <li>Print a copy for your records</li>
+            <li>Send the original via <strong>certified mail with return receipt requested</strong></li>
+            <li>Keep proof of mailing and delivery</li>
+            <li>Wait 30 days for a response</li>
+            <li>If no response, consult with a legal professional</li>
+          </ol>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This form is a template. Consult legal counsel before use.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/forms.js"></script>
+</body>
+</html>
+
+

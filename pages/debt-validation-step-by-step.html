@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Debt Validation - Step by Step Guide">
+    <title>Debt Validation Step-by-Step - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/wizard.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <a href="debt-validation-form.html">Debt Validation</a>
+          <span class="separator">/</span>
+          <span class="current">Step-by-Step Guide</span>
+        </div>
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <h1 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary);">Debt Validation</h1>
+          <p class="lead">Step-by-step interactive guide to request debt validation from creditors or collection agencies.</p>
+          <div style="margin-top: 1.5rem;">
+            <a href="debt-validation-form.html" class="btn btn-secondary" style="margin-right: 1rem;">Full Form</a>
+            <a href="forms.html" class="btn btn-primary">All Forms</a>
+          </div>
+        </div>
+
+        <div class="wizard-container" id="debtValidationWizard">
+          <div class="wizard-header">
+            <h2>Debt Validation Process</h2>
+            <p>Complete each step to generate your debt validation request</p>
+          </div>
+
+          <div class="wizard-progress">
+            <div class="wizard-steps">
+              <div class="wizard-step active" data-step="0">
+                <div class="wizard-step-circle">1</div>
+                <div class="wizard-step-label">Your Info</div>
+              </div>
+              <div class="wizard-step" data-step="1">
+                <div class="wizard-step-circle">2</div>
+                <div class="wizard-step-label">Creditor</div>
+              </div>
+              <div class="wizard-step" data-step="2">
+                <div class="wizard-step-circle">3</div>
+                <div class="wizard-step-label">Debt Info</div>
+              </div>
+              <div class="wizard-step" data-step="3">
+                <div class="wizard-step-circle">4</div>
+                <div class="wizard-step-label">Validation</div>
+              </div>
+              <div class="wizard-step" data-step="4">
+                <div class="wizard-step-circle">5</div>
+                <div class="wizard-step-label">Review</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-body">
+            <!-- Step 1 -->
+            <div class="wizard-step-content active" data-step-index="0">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">1</div>
+                  <h3>Your Information</h3>
+                </div>
+                <p>Enter your contact information. This will be used as the sender of the debt validation request.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="dv_yourName">Full Name <span class="required">*</span></label>
+                      <input type="text" id="dv_yourName" name="yourName" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="dv_yourAddress">Address <span class="required">*</span></label>
+                      <input type="text" id="dv_yourAddress" name="yourAddress" required>
+                    </div>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="dv_yourCity">City <span class="required">*</span></label>
+                      <input type="text" id="dv_yourCity" name="yourCity" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="dv_yourState">State <span class="required">*</span></label>
+                      <input type="text" id="dv_yourState" name="yourState" required>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_yourZip">ZIP Code <span class="required">*</span></label>
+                    <input type="text" id="dv_yourZip" name="yourZip" required>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wizard-step-content" data-step-index="1">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">2</div>
+                  <h3>Creditor / Collector Information</h3>
+                </div>
+                <p>Enter the information for the creditor or collection agency you are requesting validation from.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="dv_creditorName">Creditor/Collection Agency Name <span class="required">*</span></label>
+                    <input type="text" id="dv_creditorName" name="creditorName" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_creditorAddress">Address <span class="required">*</span></label>
+                    <input type="text" id="dv_creditorAddress" name="creditorAddress" required>
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="dv_creditorCity">City <span class="required">*</span></label>
+                      <input type="text" id="dv_creditorCity" name="creditorCity" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="dv_creditorState">State <span class="required">*</span></label>
+                      <input type="text" id="dv_creditorState" name="creditorState" required>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_creditorZip">ZIP Code <span class="required">*</span></label>
+                    <input type="text" id="dv_creditorZip" name="creditorZip" required>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="wizard-step-content" data-step-index="2">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">3</div>
+                  <h3>Debt Information</h3>
+                </div>
+                <p>Provide details about the debt in question. Include all known account information.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-group">
+                    <label for="dv_accountNumber">Account Number (if known)</label>
+                    <input type="text" id="dv_accountNumber" name="accountNumber">
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_debtAmount">Amount Alleged Owed <span class="required">*</span></label>
+                    <input type="text" id="dv_debtAmount" name="debtAmount" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_dateOfDebt">Date of Original Debt</label>
+                    <input type="date" id="dv_dateOfDebt" name="dateOfDebt">
+                  </div>
+                  <div class="form-group">
+                    <label for="dv_creditorOriginal">Original Creditor (if different)</label>
+                    <input type="text" id="dv_creditorOriginal" name="creditorOriginal">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="wizard-step-content" data-step-index="3">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">4</div>
+                  <h3>Validation Requested</h3>
+                </div>
+                <p>Select the types of validation you are requesting from the creditor or collector.</p>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <input type="checkbox" id="dv_validateDebt" name="validateDebt" checked>
+                    <label for="dv_validateDebt">Verification of the debt amount</label>
+                  </div>
+                  <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <input type="checkbox" id="dv_validateName" name="validateName" checked>
+                    <label for="dv_validateName">Proof that I am the responsible party</label>
+                  </div>
+                  <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <input type="checkbox" id="dv_validateContract" name="validateContract" checked>
+                    <label for="dv_validateContract">Copy of the original contract/agreement</label>
+                  </div>
+                  <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <input type="checkbox" id="dv_validateAssignment" name="validateAssignment">
+                    <label for="dv_validateAssignment">Documentation of debt assignment (if applicable)</label>
+                  </div>
+                  <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <input type="checkbox" id="dv_validateLicense" name="validateLicense">
+                    <label for="dv_validateLicense">Proof of licensing to collect debts in my state</label>
+                  </div>
+                  <div class="form-group" style="margin-top: 1.5rem;">
+                    <label for="dv_additionalInfo">Additional Information</label>
+                    <textarea id="dv_additionalInfo" name="additionalInfo" rows="3" placeholder="Any additional context..."></textarea>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="wizard-step-content" data-step-index="4">
+              <div class="step-card-wizard">
+                <div class="step-header">
+                  <div class="step-number">5</div>
+                  <h3>Review & Submit</h3>
+                </div>
+                <p>Review your information and add your signature to complete the debt validation request.</p>
+
+                <div class="alert alert-info" style="margin-top: 1.5rem;">
+                  <strong>Tip:</strong> Send this form via certified mail with return receipt requested. Keep copies for your records.
+                </div>
+
+                <div class="form-wizard" style="margin-top: 2rem;">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="dv_signatureDate">Date <span class="required">*</span></label>
+                      <input type="date" id="dv_signatureDate" name="signatureDate" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="dv_signature">Signature <span class="required">*</span></label>
+                      <input type="text" id="dv_signature" name="signature" required placeholder="Type full name">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-footer">
+            <button type="button" class="btn btn-secondary" data-wizard="prev">← Previous</button>
+            <span class="wizard-step-counter">Step 1 of 5</span>
+            <div class="wizard-actions">
+              <button type="button" class="btn btn-secondary" onclick="clearWizard('debtValidationWizard')">Reset</button>
+              <button type="button" class="btn btn-success" data-wizard="complete">Complete</button>
+              <button type="button" class="btn btn-primary" data-wizard="next">Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Next Steps After Completion</h2>
+          <ol style="margin-left: 2rem; color: var(--text-medium); line-height: 2;">
+            <li>Print a copy of your completed form</li>
+            <li>Send the original via <strong>certified mail with return receipt requested</strong></li>
+            <li>Keep proof of mailing and delivery</li>
+            <li>Wait 30 days for a response</li>
+            <li>If no response, consult with a legal professional</li>
+          </ol>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+          <a href="debt-validation-form.html" class="btn btn-primary" style="margin-left: 1rem;">Full Form</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This form is a template. Consult legal counsel before use.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/wizard.js"></script>
+  <script>
+    let debtWizard;
+
+    document.addEventListener('DOMContentLoaded', function() {
+      debtWizard = new StepWizard('debtValidationWizard', {
+        currentStep: 0,
+        showProgress: true,
+        allowSkip: false,
+        onComplete: function(data) {
+          showCompletion('debtValidationWizard', 'debt-validation-form.html');
+        }
+      });
+
+      debtWizard.loadFromStorage();
+    });
+
+    function clearWizard(wizardId) {
+      if (confirm('Are you sure you want to reset all progress?')) {
+        const wizard = document.getElementById(wizardId);
+        if (wizard && wizard._wizardInstance) {
+          wizard._wizardInstance.reset();
+        }
+      }
+    }
+
+    function showCompletion(wizardId, redirectUrl) {
+      const container = document.getElementById(wizardId);
+      if (!container) return;
+
+      const wizardBody = container.querySelector('.wizard-body');
+      const wizardFooter = container.querySelector('.wizard-footer');
+      const wizardProgress = container.querySelector('.wizard-progress');
+      const wizardHeader = container.querySelector('.wizard-header');
+
+      if (wizardProgress) wizardProgress.style.display = 'none';
+      if (wizardFooter) wizardFooter.style.display = 'none';
+      if (wizardHeader) {
+        wizardHeader.innerHTML = `
+          <div class="wizard-completion">
+            <div class="completion-icon">✅</div>
+            <h3>Debt Validation Ready!</h3>
+            <p>Your debt validation request is complete. Print it and send via certified mail.</p>
+          </div>
+        `;
+      }
+
+      if (wizardBody) {
+        wizardBody.innerHTML = `
+          <div class="wizard-completion">
+            <div class="completion-icon">✅</div>
+            <h3>Form Complete!</h3>
+            <p>Your debt validation request has been prepared. Remember to send it via certified mail with return receipt requested.</p>
+            <div style="margin-top: 2rem;">
+              <a href="${redirectUrl}" class="btn btn-primary">View Full Form</a>
+              <button class="btn btn-secondary" style="margin-left: 1rem;" onclick="location.reload()">Start Over</button>
+            </div>
+          </div>
+        `;
+      }
+    }
+  </script>
+</body>
+</html>
+
+

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="9 Steps to 100K Interactive Worksheet - Track your financial goals">
+    <title>9 Steps Worksheet - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/forms.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html" class="active">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="9-steps.html">9 Steps to 100K</a>
+          <span class="separator">/</span>
+          <span class="current">Interactive Worksheet</span>
+        </div>
+        <p class="lead">Interactive planner and tracker for your journey to $100,000. Fill out each section, save your progress, and print for your records.</p>
+
+        <form id="worksheetForm">
+          <div class="form-container">
+            <div class="form-section">
+              <h3>Starting Point</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="currentNetWorth">Current Net Worth ($) <span class="required">*</span></label>
+                  <input type="number" id="currentNetWorth" name="currentNetWorth" required>
+                </div>
+                <div class="form-group">
+                  <label for="targetDate">Target Date to Reach 100K</label>
+                  <input type="date" id="targetDate" name="targetDate">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="monthlySavingsTarget">Monthly Savings Target ($)</label>
+                <input type="number" id="monthlySavingsTarget" name="monthlySavingsTarget">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 1: Financial Assessment</h3>
+              <div class="form-group">
+                <label for="monthlyIncome">Monthly Income ($) <span class="required">*</span></label>
+                <input type="number" id="monthlyIncome" name="monthlyIncome" required>
+              </div>
+              <div class="form-group">
+                <label for="monthlyExpenses">Monthly Expenses ($)</label>
+                <input type="number" id="monthlyExpenses" name="monthlyExpenses">
+              </div>
+              <div class="form-group">
+                <label for="totalDebt">Total Debt ($)</label>
+                <input type="number" id="totalDebt" name="totalDebt">
+              </div>
+              <div class="form-group">
+                <label for="assessmentNotes">Assessment Notes</label>
+                <textarea id="assessmentNotes" name="assessmentNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 2: Goal Setting</h3>
+              <div class="form-group">
+                <label for="milestone1">Milestone 1: $10,000</label>
+                <input type="text" id="milestone1" name="milestone1" placeholder="Target date or strategy">
+              </div>
+              <div class="form-group">
+                <label for="milestone2">Milestone 2: $25,000</label>
+                <input type="text" id="milestone2" name="milestone2" placeholder="Target date or strategy">
+              </div>
+              <div class="form-group">
+                <label for="milestone3">Milestone 3: $50,000</label>
+                <input type="text" id="milestone3" name="milestone3" placeholder="Target date or strategy">
+              </div>
+              <div class="form-group">
+                <label for="milestone4">Milestone 4: $75,000</label>
+                <input type="text" id="milestone4" name="milestone4" placeholder="Target date or strategy">
+              </div>
+              <div class="form-group">
+                <label for="milestone5">Milestone 5: $100,000</label>
+                <input type="text" id="milestone5" name="milestone5" placeholder="Target date or strategy">
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 3: Budget Creation</h3>
+              <div class="form-group">
+                <label for="housingCost">Housing ($/month)</label>
+                <input type="number" id="housingCost" name="housingCost">
+              </div>
+              <div class="form-group">
+                <label for="transportationCost">Transportation ($/month)</label>
+                <input type="number" id="transportationCost" name="transportationCost">
+              </div>
+              <div class="form-group">
+                <label for="foodCost">Food ($/month)</label>
+                <input type="number" id="foodCost" name="foodCost">
+              </div>
+              <div class="form-group">
+                <label for="utilitiesCost">Utilities ($/month)</label>
+                <input type="number" id="utilitiesCost" name="utilitiesCost">
+              </div>
+              <div class="form-group">
+                <label for="otherExpenses">Other Expenses ($/month)</label>
+                <input type="number" id="otherExpenses" name="otherExpenses">
+              </div>
+              <div class="form-group">
+                <label for="budgetNotes">Budget Optimization Notes</label>
+                <textarea id="budgetNotes" name="budgetNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 4: Emergency Fund</h3>
+              <div class="form-group">
+                <label for="currentEmergencyFund">Current Emergency Fund ($)</label>
+                <input type="number" id="currentEmergencyFund" name="currentEmergencyFund">
+              </div>
+              <div class="form-group">
+                <label for="targetEmergencyFund">Target Emergency Fund ($)</label>
+                <input type="number" id="targetEmergencyFund" name="targetEmergencyFund" value="10000">
+              </div>
+              <div class="form-group">
+                <label for="emergencyFundStrategy">Strategy to Build Emergency Fund</label>
+                <textarea id="emergencyFundStrategy" name="emergencyFundStrategy" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 5: Debt Management</h3>
+              <div class="form-group">
+                <label for="highInterestDebt">High Interest Debt ($)</label>
+                <input type="number" id="highInterestDebt" name="highInterestDebt">
+              </div>
+              <div class="form-group">
+                <label for="debtPayoffStrategy">Debt Payoff Strategy</label>
+                <select id="debtPayoffStrategy" name="debtPayoffStrategy">
+                  <option value="">Select strategy</option>
+                  <option value="avalanche">Avalanche (highest interest first)</option>
+                  <option value="snowball">Snowball (smallest balance first)</option>
+                  <option value="consolidation">Debt consolidation</option>
+                  <option value="settlement">Debt settlement</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="debtNotes">Debt Management Notes</label>
+                <textarea id="debtNotes" name="debtNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 6: Income Optimization</h3>
+              <div class="form-group">
+                <label for="sideIncome1">Side Income Source 1</label>
+                <input type="text" id="sideIncome1" name="sideIncome1" placeholder="e.g., Freelancing">
+              </div>
+              <div class="form-group">
+                <label for="sideIncome1Amount">Monthly Amount ($)</label>
+                <input type="number" id="sideIncome1Amount" name="sideIncome1Amount">
+              </div>
+              <div class="form-group">
+                <label for="sideIncome2">Side Income Source 2</label>
+                <input type="text" id="sideIncome2" name="sideIncome2" placeholder="e.g., Consulting">
+              </div>
+              <div class="form-group">
+                <label for="sideIncome2Amount">Monthly Amount ($)</label>
+                <input type="number" id="sideIncome2Amount" name="sideIncome2Amount">
+              </div>
+              <div class="form-group">
+                <label for="incomeOptimizationNotes">Income Optimization Notes</label>
+                <textarea id="incomeOptimizationNotes" name="incomeOptimizationNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 7: Strategic Saving</h3>
+              <div class="form-group">
+                <label for="monthlySavingsGoal">Monthly Savings Goal ($)</label>
+                <input type="number" id="monthlySavingsGoal" name="monthlySavingsGoal">
+              </div>
+              <div class="form-group">
+                <label for="savingsAccountType">Savings Account Type</label>
+                <select id="savingsAccountType" name="savingsAccountType">
+                  <option value="">Select type</option>
+                  <option value="high-yield">High-Yield Savings</option>
+                  <option value="money-market">Money Market</option>
+                  <option value="cd">Certificate of Deposit</option>
+                  <option value="retirement">Retirement Account</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="savingStrategyNotes">Saving Strategy Notes</label>
+                <textarea id="savingStrategyNotes" name="savingStrategyNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 8: Smart Investing</h3>
+              <div class="form-group">
+                <label for="investmentAccount">Investment Account Type</label>
+                <select id="investmentAccount" name="investmentAccount">
+                  <option value="">Select type</option>
+                  <option value="brokerage">Brokerage Account</option>
+                  <option value="401k">401(k)</option>
+                  <option value="ira">IRA</option>
+                  <option value="real-estate">Real Estate</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="monthlyInvestment">Monthly Investment Amount ($)</label>
+                <input type="number" id="monthlyInvestment" name="monthlyInvestment">
+              </div>
+              <div class="form-group">
+                <label for="riskTolerance">Risk Tolerance</label>
+                <select id="riskTolerance" name="riskTolerance">
+                  <option value="">Select level</option>
+                  <option value="conservative">Conservative</option>
+                  <option value="moderate">Moderate</option>
+                  <option value="aggressive">Aggressive</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="investmentNotes">Investment Strategy Notes</label>
+                <textarea id="investmentNotes" name="investmentNotes" rows="3"></textarea>
+              </div>
+            </div>
+
+            <div class="form-section">
+              <h3>Step 9: Review & Adjust</h3>
+              <div class="form-group">
+                <label for="reviewFrequency">Review Frequency</label>
+                <select id="reviewFrequency" name="reviewFrequency">
+                  <option value="">Select frequency</option>
+                  <option value="weekly">Weekly</option>
+                  <option value="biweekly">Bi-weekly</option>
+                  <option value="monthly">Monthly</option>
+                  <option value="quarterly">Quarterly</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="reviewNotes">Review Notes & Adjustments</label>
+                <textarea id="reviewNotes" name="reviewNotes" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" onclick="validateForm()">Validate Form</button>
+              <button type="button" class="btn btn-success" onclick="saveFormData()">Save Progress</button>
+              <button type="button" class="btn btn-secondary" onclick="printForm()">Print Form</button>
+              <button type="button" class="btn btn-danger" onclick="clearForm()">Clear</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="content-section" style="margin-top: 2rem;">
+          <h2>Progress Tracker</h2>
+          <div id="progressTracker" style="padding: 1.5rem; background: var(--bg-light); border-radius: 8px;">
+            <p><strong>Current Net Worth:</strong> <span id="displayNetWorth">$0</span></p>
+            <p><strong>Target:</strong> $100,000</p>
+            <p><strong>Progress:</strong> <span id="displayProgress">0%</span></p>
+            <div style="background: var(--border); height: 20px; border-radius: 10px; overflow: hidden; margin-top: 1rem;">
+              <div id="progressBar" style="background: linear-gradient(90deg, var(--secondary), var(--accent)); height: 100%; width: 0%; transition: width 0.5s;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+          <a href="forms.html" class="btn btn-secondary">Back to Forms</a>
+          <a href="9-steps.html" class="btn btn-primary" style="margin-left: 1rem;">View 9 Steps Guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>This worksheet is a planning tool. Results are not guaranteed.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/forms.js"></script>
+  <script>
+    function updateProgress() {
+      const netWorth = parseFloat(document.getElementById('currentNetWorth').value) || 0;
+      const progress = Math.min((netWorth / 100000) * 100, 100);
+      
+      document.getElementById('displayNetWorth').textContent = '$' + netWorth.toLocaleString();
+      document.getElementById('displayProgress').textContent = progress.toFixed(1) + '%';
+      document.getElementById('progressBar').style.width = progress + '%';
+    }
+
+    document.getElementById('currentNetWorth').addEventListener('input', updateProgress);
+
+    document.addEventListener('DOMContentLoaded', function() {
+      updateProgress();
+    });
+  </script>
+</body>
+</html>
+
+

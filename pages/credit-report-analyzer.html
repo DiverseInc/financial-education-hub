@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Credit Report Analyzer - Identify errors, dispute items, and understand your credit report">
+    <title>Credit Report Analyzer - Diverse Industries Inc</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a8a' stroke-width='2'%3E%3Cpath d='M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/wizard.css">
+  </head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <a href="../index.html" style="color: white; text-decoration: none;">Diverse Industries Inc</a>
+      </div>
+      <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/forms.html">Forms</a></li>
+          <li><a href="../pages/everything-ucc.html">Everything UCC</a></li>
+          <li><a href="../pages/modern-money-mechanics.html">Modern Money Mechanics</a></li>
+          <li><a href="../pages/9-steps.html">9 Steps to 100K</a></li>
+          <li><a href="../pages/resources.html">Resources</a></li>
+          <li><a href="../pages/credit-report-analyzer.html" class="active">Credit Analyzer</a></li>
+        <li><a href="../user-guide.html">User Guide</a></li>
+
+        </ul>
+        </nav>
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu">☰</button>
+      <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="content-page">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span class="separator">/</span>
+          <a href="forms.html">Forms</a>
+          <span class="separator">/</span>
+          <span class="current">Credit Report Analyzer</span>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <h1 style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--primary);">Credit Report Analyzer</h1>
+          <p class="lead">Upload your credit report text and identify errors, disputable items, and actionable recommendations.</p>
+        </div>
+
+        <div class="content-section">
+          <h2>Paste Your Credit Report</h2>
+          <p>Paste the text of your credit report below. The analyzer will identify potential errors, suspicious items, and actionable dispute points.</p>
+
+          <div class="wizard-container" id="creditAnalyzerWizard">
+            <div class="wizard-header">
+              <h2>Analysis Setup</h2>
+              <p>Paste your credit report and configure which checks to run</p>
+            </div>
+
+            <div class="wizard-content">
+              <div class="form-section">
+                <h3>Credit Report Text</h3>
+                <div class="form-group">
+                  <label for="creditReportText">Paste credit report contents here</label>
+                  <textarea id="creditReportText" rows="12" placeholder="Paste your full credit report text here..."></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="creditFileUpload" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <span>Or upload a file (TXT, PDF, CSV)</span>
+                  </label>
+                  <input type="file" id="creditFileUpload" accept=".txt,.pdf,.csv,.json" style="width: 100%;">
+                  <p style="color: var(--text-light); font-size: 0.85rem; margin-top: 0.5rem;">File content will be converted to text automatically</p>
+                </div>
+
+                <h3>Analysis Options</h3>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="yourName">Your Full Name</label>
+                    <input type="text" id="yourName" placeholder="As it appears on the report">
+                  </div>
+                  <div class="form-group">
+                    <label for="yourSSN">SSN (last 4 digits)</label>
+                    <input type="text" id="yourSSN" maxlength="4" placeholder="Only last 4 digits">
+                  </div>
+                </div>
+
+                <div style="margin: 1.5rem 0;">
+                  <fieldset style="border: 1px solid var(--border); border-radius: 8px; padding: 1rem;">
+                    <legend style="padding: 0 0.5rem; color: var(--text-medium); font-size: 0.9rem;">Check Types</legend>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem;">
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkAccounts" checked> Accounts/Accts
+                      </label>
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkInquiries" checked> Inquiries
+                      </label>
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkDerogatory" checked> Derogatory/Public Records
+                      </label>
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkDuplicate" checked> Duplicates
+                      </label>
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkAddress" checked> Address discrepancies
+                      </label>
+                      <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="checkLatePayments" checked> Late payments
+                      </label>
+                    </div>
+                  </fieldset>
+                </div>
+
+                <div style="text-align: center;">
+                  <button class="btn btn-primary" onclick="runCreditAnalysis()" style="font-size: 1.1rem; padding: 1rem 2.5rem;">
+                    🔍 Run Credit Report Analysis
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-section" id="analysisResults" style="display: none;">
+          <h2>Analysis Results</h2>
+          <div id="resultsContent"></div>
+        </div>
+
+        <div class="content-section" style="display: none;" id="disputeSection">
+          <h2>Generate Dispute Letter</h2>
+          <p>Based on the analysis results, generate a formal dispute letter with all identified issues.</p>
+          <div style="text-align: center;">
+            <button class="btn btn-primary" onclick="generateDisputeLetter()">Generate Dispute Letter</button>
+            <a href="early-warnings-dispute.html" class="btn btn-secondary">Go to Dispute Form</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Diverse Industries Inc. All rights reserved.</p>
+      <p>Educational resources for financial literacy and wealth building.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    function runCreditAnalysis() {
+      const reportText = document.getElementById('creditReportText').value.trim();
+      const yourName = document.getElementById('yourName').value.trim();
+      const checkAccounts = document.getElementById('checkAccounts').checked;
+      const checkInquiries = document.getElementById('checkInquiries').checked;
+      const checkDerogatory = document.getElementById('checkDerogatory').checked;
+      const checkDuplicate = document.getElementById('checkDuplicate').checked;
+      const checkAddress = document.getElementById('checkAddress').checked;
+      const checkLatePayments = document.getElementById('checkLatePayments').checked;
+
+      const resultsContainer = document.getElementById('resultsContent');
+      let results = [];
+      let hasIssues = false;
+
+      const text = reportText.toLowerCase();
+      const lines = reportText.split('\n');
+
+      if (checkDerogatory) {
+        if (text.includes('collection') || text.includes('charge off') || text.includes('repossess')) {
+          results.push({
+            type: 'error',
+            title: 'Collections/Charge-Offs',
+            description: 'Collection accounts or charged-off debts found on report',
+            severity: 'High',
+            recommendation: 'Verify each collection is yours. Dispute if statute of limitations has expired or if debt is not yours.'
+          });
+          hasIssues = true;
+        }
+
+        if (text.includes('bankrupt')) {
+          results.push({
+            type: 'warning',
+            title: 'Bankruptcy',
+            description: 'Bankruptcy filing found on report',
+            severity: 'Critical',
+            recommendation: 'Verify case numbers and dates. Bankruptcies should fall off after 7-10 years.'
+          });
+          hasIssues = true;
+        }
+
+        if (text.includes('lien')) {
+          results.push({
+            type: 'warning',
+            title: 'Tax Lien',
+            description: 'Tax lien found on report',
+            severity: 'High',
+            recommendation: 'Tax liens should only appear if unpaid. Verify status with IRS.'
+          });
+          hasIssues = true;
+        }
+      }
+
+      if (checkLatePayments) {
+        const latePattern = /(\d+)\s*(?:days?|mo|month)\s*(?:late|delinquent)/gi;
+        const lateMatches = reportText.match(latePattern);
+        if (lateMatches && lateMatches.length > 0) {
+          results.push({
+            type: 'warning',
+            title: 'Late Payment(s) Found',
+            description: lateMatches.length + ' late payments detected',
+            severity: 'Medium',
+            recommendation: 'Verify each late payment is accurate. Dispute any that are incorrect or not yours.'
+          });
+          hasIssues = true;
+        }
+      }
+
+      if (checkDuplicate) {
+        const accountNames = [];
+        const dupPattern = /(\w+\s*\w*)\s*(?:account|\*#)(\d+)/gi;
+        const matches = reportText.match(dupPattern);
+        if (matches && matches.length > 1) {
+          const seen = new Set();
+          matches.forEach(function(m) {
+            if (seen.has(m)) {
+              results.push({
+                type: 'error',
+                title: 'Duplicate Account Entry',
+                description: 'Duplicate account found: ' + m,
+                severity: 'High',
+                recommendation: 'Request removal of duplicate entry from credit bureau.'
+              });
+              hasIssues = true;
+            }
+            seen.add(m);
+          });
+        }
+      }
+
+      if (checkAddress) {
+        const addressPatterns = /address:\s*([^\n]+)/gi;
+        const addresses = [];
+        let match;
+        while ((match = addressPatterns.exec(reportText)) !== null) {
+          addresses.push(match[1].trim());
+        }
+        if (addresses.length > 0) {
+          const addressRegex = /(\d+)\s+([^\n,]+),\s*([A-Z]{2})\s*(\d+)/gi;
+          const seenAddresses = new Set();
+          addresses.forEach(function(addr) {
+            if (seenAddresses.has(addr)) {
+              return;
+            }
+            seenAddresses.add(addr);
+          });
+
+          if (addresses.length > 3) {
+            results.push({
+              type: 'warning',
+              title: 'Multiple Addresses',
+              description: 'Report shows ' + addresses.length + ' different addresses',
+              severity: 'Medium',
+              recommendation: 'Verify all addresses are legitimate. Dispute any unfamiliar addresses.'
+            });
+            hasIssues = true;
+          }
+        }
+      }
+
+      if (checkAccounts) {
+        const accountPattern = /(\w+)\s*(?:credit|card|loan|mortgage|auto|student)\s*.*\$([0-9,]+\.?\d*)/gi;
+        let acctMatch;
+        let accountCount = 0;
+        let highBalanceAccounts = 0;
+        while ((acctMatch = accountPattern.exec(reportText)) !== null) {
+          accountCount++;
+        }
+        if (accountCount > 0) {
+          results.push({
+            type: 'info',
+            title: 'Account Summary',
+            description: 'Found ' + accountCount + ' accounts on report',
+            severity: 'Info',
+            recommendation: 'Review each account for accuracy. Verify balances and payment status.'
+          });
+        }
+      }
+
+      if (checkInquiries) {
+        if (text.includes('inquiry') || text.includes('inquiries')) {
+          const inquiryRegex = /(\w+\s*\w*)\s*(?:inquiry|inquiries)/gi;
+          let inquiryMatches = 0;
+          let inquiryMatch;
+          while ((inquiryMatch = inquiryRegex.exec(reportText)) !== null) {
+            inquiryMatches++;
+          }
+          if (inquiryMatches > 3) {
+            results.push({
+              type: 'warning',
+              title: 'Excessive Inquiries',
+              description: 'Found ' + inquiryMatches + ' inquiries (recommended max: 3-4 per year)',
+              severity: 'High',
+              recommendation: 'Multiple inquiries can lower your credit score by up to 60 points. Dispute any unauthorized inquiries.'
+            });
+            hasIssues = true;
+          }
+        }
+      }
+
+      if (results.length === 0) {
+        results.push({
+          type: 'info',
+          title: 'No Issues Found',
+          description: 'No potential issues detected in your credit report',
+          severity: 'Info',
+          recommendation: 'Your report appears clean. Continue monitoring regularly.'
+        });
+      }
+
+      let html = '<div class="results-summary" style="margin-bottom: 2rem;">';
+      html += '<p style="color: var(--text-medium); margin-bottom: 1rem;">Found <strong>' + results.length + '</strong> items. ';
+      html += results.filter(function(r) { return r.type === 'error'; }).length + ' require attention.</p>';
+      html += '</div>';
+
+      html += '<div style="display: grid; gap: 1rem;">';
+      results.forEach(function(result) {
+        const typeIcons = {
+          'error': '❌',
+          'warning': '⚠️',
+          'info': 'ℹ️'
+        };
+        const typeColors = {
+          'error': 'var(--danger)',
+          'warning': 'var(--warning)',
+          'info': 'var(--secondary)'
+        };
+        html += '<div class="card" style="border-left: 4px solid ' + typeColors[result.type] + ';">';
+        html += '<div style="display: flex; align-items: flex-start; gap: 1rem;">';
+        html += '<div style="font-size: 1.5rem;">' + (typeIcons[result.type] || 'ℹ️') + '</div>';
+        html += '<div style="flex: 1;">';
+        html += '<h3 style="color: ' + typeColors[result.type] + '; margin-bottom: 0.5rem;">' + result.title + '</h3>';
+        html += '<p style="color: var(--text-medium); margin-bottom: 0.5rem;"><strong>Severity:</strong> ' + result.severity + '</p>';
+        html += '<p style="color: var(--text-medium); margin-bottom: 1rem;">' + result.description + '</p>';
+        html += '<div style="background: var(--bg-light); padding: 1rem; border-radius: 8px;">';
+        html += '<strong>Recommendation:</strong> ' + result.recommendation;
+        html += '</div>';
+        html += '</div>';
+        html += '</div>';
+        html += '</div>';
+      });
+      html += '</div>';
+
+      resultsContainer.innerHTML = html;
+      document.getElementById('analysisResults').style.display = 'block';
+      document.getElementById('disputeSection').style.display = 'block';
+      hasIssues = results.some(function(r) { return r.type === 'error' || r.type === 'warning'; });
+      if (hasIssues) {
+          resultsContainer.innerHTML += '<div style="margin-top: 2rem; padding: 1rem; background: rgba(254, 226, 226, 0.5); border-radius: 8px; border-left: 4px solid var(--danger);"><strong>Action Required:</strong> Review and dispute the items marked as errors or warnings above.</div>';
+          resultsContainer.innerHTML += '<div style="margin-top: 2rem; padding: 1rem; background: rgba(219, 233, 255, 0.5); border-radius: 8px; border-left: 4px solid var(--secondary);"><strong>Tip:</strong> You have 30 days to dispute under the Fair Credit Reporting Act. Send disputes via certified mail.</div>';
+        }
+    }
+
+    function generateDisputeLetter() {
+      window.location.href = 'early-warnings-dispute.html';
+    }
+
+    document.getElementById('creditFileUpload').addEventListener('change', function(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        let content = e.target.result;
+        const textArea = document.getElementById('creditReportText');
+        if (file.type === 'text/plain' || file.type === 'text/csv' || file.name.endsWith('.txt') || file.name.endsWith('.csv')) {
+          textArea.value = content;
+        } else if (file.name.endsWith('.json')) {
+          try {
+            const json = JSON.parse(content);
+            if (json.creditReport) {
+              textArea.value = json.creditReport;
+            } else {
+              textArea.value = content;
+            }
+          } catch(err) {
+            textArea.value = content;
+          }
+        } else {
+          textArea.value = content;
+        }
+        textArea.style.display = 'block';
+      };
+      reader.readAsText(file);
+    });
+  </script>
+</body>
+</html>
